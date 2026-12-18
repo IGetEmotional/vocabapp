@@ -1,0 +1,71 @@
+{
+  "helloWorld": "Hello World!",
+  "@helloWorld": {
+    "description": "The conventional newborn programmer greeting"
+  },
+
+    "languages": "Languages",
+
+    "newLanguage": "New language",
+
+    "languageAlreadyInList": "Language already in your list",
+
+    "languageAdded": "Language added ({lang})",
+    "@languageAdded":{
+      "placeholders":{
+        "lang":{
+          "type": "String"
+        }
+      }
+    },
+
+    "nameShouldBePresent": "Language name should be present",
+
+    "deleteThisLanguageQuestion": "Delete this language? ({lang})",
+    "@deleteThisLanguageQuestion":{
+      "placeholders":{
+        "lang":{
+          "type": "String"
+        }
+      }
+    },
+
+    "languageDeleted": "Language deleted",
+
+    "wordsLanguage": "Words ({lang})",
+    "@wordsLanguage":{
+      "placeholders":{
+        "lang":{
+          "type": "String"
+        }
+      }
+    },
+
+    "addNewTranslation": "Add new translation",
+
+    "word": "Word",
+
+    "translation": "Translation",
+
+    "language": "Language",
+
+    "wordTranslationAlreadyExists": "This word-translation already exists",
+
+    "fieldsCantBeEmpty": "Fields can't be empty",
+
+    "deleteThisWordQuestion": "Delete this word? ({word} - {translation})",
+    "@deleteThisWordQuestion": {
+      "placeholders": {
+        "word": {
+          "type": "String"
+        },
+        "translation": {
+          "type": "String"
+        }
+      }
+    },
+
+    "elementNotFound": "Element not found",
+
+    "wordDeleted": "Word deleted"
+}

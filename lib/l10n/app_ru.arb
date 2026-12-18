@@ -1,0 +1,70 @@
+{
+  "helloWorld": "Привет, мир!",
+  "@helloWorld": {
+    "description": "The conventional newborn programmer greeting"
+  },
+    "languages": "Языки",
+
+    "newLanguage": "Новый язык",
+
+    "languageAlreadyInList": "Язык уже в Вашем списке",
+
+    "languageAdded": "Язык добавлен ({lang})",
+    "@languageAdded":{
+      "placeholders":{
+        "lang":{
+          "type": "String"
+        }
+      }
+    },
+
+    "nameShouldBePresent": "Требуется название языка",
+
+    "deleteThisLanguageQuestion": "Удалить этот язык? ({lang})",
+    "@deleteThisLanguageQuestion":{
+      "placeholders":{
+        "lang":{
+          "type": "String"
+        }
+      }
+    },
+
+    "languageDeleted": "Язык удалён",
+
+    "wordsLanguage": "Слова ({lang})",
+    "@wordsLanguage":{
+      "placeholders":{
+        "lang":{
+          "type": "String"
+        }
+      }
+    },
+
+    "addNewTranslation": "Добавить перевод",
+
+    "word": "Слово",
+
+    "translation": "Перевод",
+
+    "language": "Язык",
+
+    "wordTranslationAlreadyExists": "Этот перевод уже существует",
+
+    "fieldsCantBeEmpty": "Поля не должны быть пустыми",
+
+    "deleteThisWordQuestion": "Удалить это слово? ({word} - {translation})",
+    "@deleteThisWordQuestion": {
+      "placeholders": {
+        "word": {
+          "type": "String"
+        },
+        "translation": {
+          "type": "String"
+        }
+      }
+    },
+
+    "elementNotFound": "Элемент не найден",
+
+    "wordDeleted": "Слово удалено"
+}
